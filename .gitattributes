@@ -1,0 +1,90 @@
+# ==========================================
+# 1. ค่าเริ่มต้น (บังคับแปลงเป็น LF สำหรับไฟล์ Text)
+# ==========================================
+* text=auto eol=lf
+
+# ==========================================
+# 2. Linux / Docker / Server Scripts (ห้ามเป็น CRLF เด็ดขาด)
+# ==========================================
+*.sh            text eol=lf
+*.bash          text eol=lf
+*.zsh           text eol=lf
+Dockerfile      text eol=lf
+Dockerfile.*    text eol=lf
+*.dockerfile    text eol=lf
+Makefile        text eol=lf
+.env*           text eol=lf
+.gitignore      text eol=lf
+.gitattributes  text eol=lf
+*.service       text eol=lf
+
+# ==========================================
+# 3. โค้ดหลัก, Config และ Obsidian Vault
+# ==========================================
+*.py            text eol=lf
+*.js            text eol=lf
+*.mjs           text eol=lf
+*.cjs           text eol=lf
+*.ts            text eol=lf
+*.tsx           text eol=lf
+*.jsx           text eol=lf
+*.html          text eol=lf
+*.css           text eol=lf
+*.scss          text eol=lf
+*.json          text eol=lf
+*.canvas        text eol=lf
+*.yml           text eol=lf
+*.yaml          text eol=lf
+*.toml          text eol=lf
+*.ini           text eol=lf
+*.conf          text eol=lf
+*.md            text eol=lf
+*.txt           text eol=lf
+*.csv           text eol=lf
+*.sql           text eol=lf
+*.mq4           text eol=lf
+*.mq5           text eol=lf
+*.mqh           text eol=lf
+*.pine          text eol=lf
+
+# ==========================================
+# 4. Windows Scripts (เฉพาะไฟล์ที่รันบน jhom-pc)
+# ==========================================
+*.bat           text eol=crlf
+*.cmd           text eol=crlf
+*.ps1           text eol=crlf
+
+# ==========================================
+# 5. Binary Files (ห้าม Git แปลง Line Ending)
+# ==========================================
+*.png           binary
+*.jpg           binary
+*.jpeg          binary
+*.gif           binary
+*.webp          binary
+*.ico           binary
+*.svg           text eol=lf
+*.pdf           binary
+*.xlsx          binary
+*.xls           binary
+*.docx          binary
+*.doc           binary
+*.pptx          binary
+*.mp4           binary
+*.mov           binary
+*.mkv           binary
+*.mp3           binary
+*.wav           binary
+*.zip           binary
+*.tar           binary
+*.gz            binary
+*.7z            binary
+*.woff          binary
+*.woff2         binary
+*.ttf           binary
+*.otf           binary
+*.sqlite        binary
+*.sqlite3       binary
+*.db            binary
+*.exe           binary
+*.dll           binary
